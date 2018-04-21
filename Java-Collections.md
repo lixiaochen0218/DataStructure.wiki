@@ -1,4 +1,15 @@
-ArrayList -> Object []
+ArrayList -> Object [ ]
+
+LinkedList -> Node 链表
+
+线性表
+
+* 顺序组 ArrayList 
+
+* 链表 
+1. 循环链表 
+2. 双向链表表 
+3. 双向链表 LinkedList 
 
 oldCapacity + (oldCapacity >> 1)，相当于扩容1.5倍
 
