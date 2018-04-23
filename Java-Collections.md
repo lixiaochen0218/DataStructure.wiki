@@ -32,7 +32,7 @@ String -> char [ ]
 
 initializing a Node[ ] with length of 16, (int size = 0 )
 
-`putVal(hash(key), key, value, false, evict);`
+`putVal(hash(key), key, value, false, evict);`  计算key的hash值，算出元素在底层数组中的下标位置
 
 The node object in the table array becoming LinkedList when hash(key) function return with existing array index(index conflict)
 
